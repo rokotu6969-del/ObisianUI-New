@@ -20088,7 +20088,7 @@ function Library:CreateWindow(WindowInfo)
                 Tab:SetExpanded(true)
             end
 
-            Library:PlayTabAnimation(TabCanvas, true)
+            Library:PlayTabAnimation(Tab, true)
             Tab:RefreshSides()
 
             Library.ActiveTab = Tab
