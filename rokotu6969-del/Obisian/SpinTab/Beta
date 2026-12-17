@@ -2807,9 +2807,9 @@ function Library:PlayTabAnimation(Tab, Showing: boolean, OnComplete: (() -> ())?
 
     -- タブを表示するときだけアイコンを回転
     if Showing and typeof(Tab) == "table" then
-        local IconGui = Tab.IconImage
-            or Tab.IconLabel
-            or (Tab.Button and (Tab.Button:FindFirstChild("Icon", true) or Tab.Button:FindFirstChildOfClass("ImageLabel")))
+      local IconGui = Tab.IconImage
+           or Tab.IconLabel
+           or (Tab.Button and (Tab.Button:FindFirstChild("Icon", true) or Tab.Button:FindFirstChildWhichIsA("ImageLabel", true)))
         if IconGui then
             Library:PlayTabIconSpin(IconGui, Library.TabIconSpinInfo)
         end
